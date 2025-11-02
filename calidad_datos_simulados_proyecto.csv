@@ -1,0 +1,6 @@
+id,nombre,edad,comuna,ingreso,fecha_registro,fuente
+1,Juan Pérez,37,Santiago,650000,2024-11-01,formulario
+2,,50,Ñuñoa,-120000,2024-11-01,manual
+3,María Soto,41,,810000,,web
+4,Jorge Vega,999,Puente Alto,700000,2024-11-03,formulario
+5,Camila Díaz,28,Santiago,,2024-11-04,formulario
